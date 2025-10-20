@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tu Número</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 100px;
+    }
+    #numero {
+      font-size: 60px;
+      color: #4CAF50;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tu número es:</h1>
+  <div id="numero"></div>
+
+  <script>
+    const numero = Math.floor(Math.random() * 20) + 1;
+    document.getElementById("numero").textContent = numero;
+  </script>
+</body>
+</html>
